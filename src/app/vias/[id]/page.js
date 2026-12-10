@@ -1,6 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getVia } from "@/lib/vias";
+import Tiempo from "@/components/Tiempo";
+import { Suspense } from "react";
 
 
 
@@ -37,6 +39,11 @@ export default async function ViaPage({ params }) {
         </dl>
 
         <p className="leading-relaxed">{via.descripcion}</p>
+        <h3 className="text-2xl font-bold">Pronóstico</h3>
+        <Suspense fallback={<p>Cargando previsión…</p>}>
+            <Tiempo lat={via.lat} lon={via.lon} />
+        </Suspense>
+
     </article>
   );
 }
