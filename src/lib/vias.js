@@ -19,3 +19,11 @@ export function crearVia(datos){
   globalThis.vias.push(datos);
   return datos;
 }
+
+export function generarId(nombre) {
+  return nombre
+    .toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "") // quita tildes y convierte ñ en n
+    .replace(/[^a-z0-9]+/g, "-")                       // lo que no sea letra o número → guion
+    .replace(/^-+|-+$/g, "");                          // quita guiones al principio y al final
+}
