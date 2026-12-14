@@ -1,36 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Misión 6 - Programación web
 
-## Getting Started
+El jefe final: una aplicación Next.js 16 con App Router que combine Server Components, una ruta dinámica y un Route Handler propio (tu propio mini-API). Integra lo aprendido en todas las misiones anteriores. Elige tu modo: a mano (con la IA de consultora) o con un agente de código (Claude Code, Cursor…). Si usas agente, tu sección «Uso de IA» debe documentar la supervisión —qué instrucciones le diste, dónde se equivocó y cómo lo detectaste—, porque la defensa irá de eso.
 
-First, run the development server:
+Mi app es una página de vías de alpinismo de España para que la gente pueda consultar las vías que hay, ver la previsión del tiempo de cada una y crear vías nuevas.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Uso de IA
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Dos prompts reales que me ayudaron a entender el funcionamiento de algunas funciones.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- `como hago el formulario, los hago con zod o con las server actions` la ia me dijo que podría hacer un formulario cliente que hace post a mi route handler o una server action
+- `como despliego la web en vercel` me ayudo a desplegar la web en vercel
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## Autopsia
+- Finalmente en el formulario decidi hacer un formulario cliente contra mi API usando el route handler.
+- La ia me propuso hacer el formulario con `usestate` pero no me gustó la idea y finalmente lo hice como en la mision4 usando React hook form y zod.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
