@@ -4,6 +4,10 @@ El jefe final: una aplicación Next.js 16 con App Router que combine Server Comp
 
 Mi app es una página de vías de alpinismo de España para que la gente pueda consultar las vías que hay, ver la previsión del tiempo de cada una y crear vías nuevas.
 
+## Vercel
+
+https://m6-boss-final.vercel.app
+
 ## Uso de IA
 
 Dos prompts reales que me ayudaron a entender el funcionamiento de algunas funciones.
